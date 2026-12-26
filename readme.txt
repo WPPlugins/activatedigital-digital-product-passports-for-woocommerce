@@ -1,4 +1,4 @@
-=== ActivateDigital: Digital Product Passports for WooCommerce ===
+=== ActivatePassport: Digital Product Passports for WooCommerce ===
 Contributors: activatedigital
 Tags: digital product passport, dpp, espr, gs1, woocommerce
 Requires at least: 6.5
@@ -6,28 +6,28 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 11.2
-Stable tag: 0.4.4
+Stable tag: 0.4.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Digital Product Passports (DPP) for WooCommerce: live QR/2D passport. 70%+ pre-solved, only 5 questions for you. 22 ESPR (EU) requirements covered.
+70%+ solved before your input. A Digital Product Passport for each WooCommerce product, every value with its source. Review, approve and publish.
 
 == Description ==
 
-**Give every product in your shop its own EU Digital Product Passport.** ActivateDigital builds each one from the data your WooCommerce shop already holds, asks you only for what's missing and puts a passport badge on the product page.
+Build a Digital Product Passport for each WooCommerce product from the data your shop already holds. Review each value and its source, answer what's missing, then approve and publish.
 
-**Your first 5 passports are free.** Install the plugin, press **Connect this shop** and start with 1 product. [See a live passport](https://dppcode.org/p/9506000134352?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing)
+Each product gets its own passport on dppcode.org, with a permanent address and a badge for the product page. Your first five passports are free. Start with one product: press **Connect this shop**. [See an example passport](https://dppcode.org/p/9506000134352?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing)
 
 = The numbers =
 
-* **70%+ solved before your input.**
-* **5 questions to solve a passport, not 22 fields to fill in.**
+* **70%+ solved before your input.** In current textile testing 70%+ was solved before the merchant's input. [See the data](https://activatedigital.ai/knowledge/guides/the-data-you-already-have?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing).
+* **5 questions to solve a passport, not 25 fields to fill in.**
 * **3 steps from source data to live passport.**
 * **20+ ways to connect your data.** WooCommerce is one button.
-* **22 [EU ESPR requirements](https://activatedigital.ai/knowledge/category/textiles?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing)** for textiles.
+* **25 attributes for [textiles](https://activatedigital.ai/knowledge/category/textiles?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing)**, each with its source.
 * **1 product is enough to start.**
 
-*In current textile testing, richer existing product records reached about 71% of scoped decisions settled before the merchant answered anything, and the test flow averaged 5.1 initial product-specific confirmations per product. [See the data](https://activatedigital.ai/knowledge/guides/the-data-you-already-have?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing).*
+*In current textile testing, richer existing product records reached about 71% of scoped decisions settled before the merchant answered anything, and the test flow averaged 5.1 initial product-specific confirmations per product.*
 
 **Ready to try it?** [Create your free account](https://activatedigital.ai/workspace?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing&create=textiles) and publish your first passport today.
 
@@ -37,11 +37,11 @@ Digital Product Passports (DPP) for WooCommerce: live QR/2D passport. 70%+ pre-s
 * **One piece of data unlocks many decisions.** Composition and identity come first, because once they're established much of the rest of the passport is bookkeeping the engine does for you.
 * **You answer only what only you can know.** The engine does the research. Company facts are answered once for the whole shop.
 
-= 3 steps: Connect, Build, {Activate} =
+= 3 steps: Connect, Build, Publish =
 
-1. **Connect.** Press Connect this shop and approve on WooCommerce's own screen. Your products, variations, barcodes, weights, attributes and custom fields are read as you entered them.
+1. **Connect.** Press Connect this shop and approve on WooCommerce's own screen. Your products, variations, barcodes, weights, descriptions and custom fields are read as you entered them.
 2. **Build.** ActivateDigital works out every passport field it can, shows where each answer came from and asks only what it could not establish. Most questions are answered once for the whole shop.
-3. **{Activate}.** Approve and publish. The passport's address is written onto the product and onto each variation with its own barcode. The badge appears on the product page. Nobody pastes anything.
+3. **Publish.** Approve and publish. The passport's address is written onto the product and onto each variation with its own barcode. The badge appears on the product page. Nobody pastes anything.
 
 Learn how a passport is built: [the data you already have](https://activatedigital.ai/knowledge/guides/the-data-you-already-have?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing) and [what a GS1 Digital Link is](https://activatedigital.ai/knowledge/fields/gs1-digital-link?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing).
 
@@ -49,7 +49,7 @@ Learn how a passport is built: [the data you already have](https://activatedigit
 
 * **A passport for each product** at its own permanent address on dppcode.org, with a GS1 Digital Link and a QR code.
 * **A Digital Product Passport badge** on the product page, as a block or under the product summary.
-* **A catalogue that stays in step.** When you edit, add or bin a product, your shop tells ActivateDigital. Only products that changed are read again.
+* **A catalogue that stays in step.** When you edit or add a product, your shop tells ActivateDigital. Only products that changed are read again.
 * **Passports that stay live.** Every passport you publish keeps resolving, even if you disconnect.
 
 = Who it's for =
@@ -84,7 +84,7 @@ The plugin is free, with nothing in it locked behind payment. ActivateDigital is
 * Adds an ActivateDigital Digital Product Passports page under WooCommerce that says what to do next, with a Connect this shop button.
 * Shows the Digital Product Passport badge on the product page, linking to the published passport.
 
-The plugin keeps no data, holds no key and makes no call from your server. The connection uses WooCommerce's own approval screen, and everything else happens in the ActivateDigital console.
+The plugin keeps no shop data, holds no key and makes no call from your server. The one thing it remembers is, for each admin user, that it has asked for a review. The connection uses WooCommerce's own approval screen, and everything else happens in the ActivateDigital console.
 
 == External services ==
 
@@ -155,9 +155,9 @@ Nothing new is read and nothing new is published, and every passport you already
 
 Yes. The plugin stores nothing on orders.
 
-= Can I see a real passport? =
+= Can I see an example passport? =
 
-Yes. [Open a live passport](https://dppcode.org/p/9506000134352?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing) and scan its QR code.
+Yes. [Open an example passport](https://dppcode.org/p/9506000134352?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing) and scan its QR code.
 
 = Where do I get help? =
 
@@ -167,11 +167,15 @@ Email hi@activatedigital.ai or visit https://activatedigital.ai/woocommerce-digi
 
 1. 20+ ways to connect your data. WooCommerce is one button, approved on WooCommerce's own screen.
 2. 70%+ resolved before your input. Your catalogue does the heavy lifting.
-3. 5 questions to solve a passport, not 22 fields to fill in.
+3. 5 questions to solve a passport, not 25 fields to fill in.
 4. 3 steps from source data to live passport. Publish, and the badge goes live on the product page.
-5. 22 EU ESPR requirements for textiles, behind every passport at its own GS1 Digital Link address.
+5. 25 textile attributes, behind every passport at its own GS1 Digital Link address.
 
 == Changelog ==
+
+= 0.4.5 =
+* The plugin is now called ActivatePassport. Your connection, your passports and their addresses stay the same.
+* The description says what the plugin does in plain words.
 
 = 0.4.4 =
 * Once your first passport is live, the plugin page asks you once whether you would leave a review. Dismiss it or follow it and it does not come back.
@@ -208,6 +212,9 @@ Email hi@activatedigital.ai or visit https://activatedigital.ai/woocommerce-digi
 * First release.
 
 == Upgrade Notice ==
+
+= 0.4.5 =
+A new name, ActivatePassport. Your connection and published passports are unchanged.
 
 = 0.4.3 =
 A redesigned plugin page and a product page badge. Your connection and published passports are unchanged.
