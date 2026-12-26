@@ -144,4 +144,26 @@
   --site-title-line:     1.06;
   --site-title-tracking: -0.032em;
   --site-lede:           clamp(1.125rem, 1.6vw, 1.375rem);
+  /* Calm cards (the owner, 16 October 2026): the public passport on a quiet blue-grey ground,
+     each part of it a raised white card. */
+  --site-ground:      #f2f4f7;
+  --site-card:        #ffffff;
+  --site-ink:         #0a1a30;
+  --site-ink-soft:    #3c4a5e;
+  --site-ink-muted:   #5f6b7c;
+  --site-hair:        rgba(10, 26, 48, 0.08);
+  --site-quiet:       #f3f5f8;
+  --site-pill-line:   #c9d2de;
+  --site-ok:          #0f7b4e;
+  --site-ok-wash:     #e7f4ee;
+  --site-lift: 0 1px 2px rgba(10, 26, 48, 0.04), 0 10px 30px -14px rgba(10, 26, 48, 0.16);
+  --site-lift-soft: 0 1px 2px rgba(10, 26, 48, 0.05);
+  --site-card-radius: 18px;
+  --site-chip-radius: 9px;
+  --site-gap:         1.25rem;
+  --site-gap-narrow:  0.75rem;
+  --site-card-pad:    1.25rem;
+  --site-card-pad-wide: 1.75rem;
+  --site-section-title: 1.0625rem;
+  --site-hero-title: clamp(1.75rem, 3.2vw, 2.5rem);
 }

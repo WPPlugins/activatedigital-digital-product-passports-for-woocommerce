@@ -83,6 +83,19 @@ function activate_digital_card($label, $value, $tone) {
         . '</span><strong class="ad-card__value">' . esc_html($value) . '</strong></div>';
 }
 
+// Asked once per person, on this page alone, after the first product carries a passport.
+function activate_digital_review_ask($words) {
+    $review = activate_digital_setting('ACTIVATE_DIGITAL_REVIEW');
+    $user = get_current_user_id();
+    $live = $review !== '' && get_user_meta($user, 'activate_digital_review_asked', true) === '' && get_posts(array(
+        'post_type' => array('product', 'product_variation'), 'post_status' => 'any', 'fields' => 'ids', 'posts_per_page' => 1,
+        'meta_key' => 'activate_digital_passport_link', 'no_found_rows' => true)); // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key
+    if ($live && update_user_meta($user, 'activate_digital_review_asked', gmdate('Y-m-d'))) {
+        echo '<div class="notice notice-info is-dismissible"><p>' . esc_html($words['platform.woocommerce.review_ask'])
+            . ' <a target="_blank" rel="noopener" href="' . esc_url($review) . '">' . esc_html($words['platform.woocommerce.review_go']) . '&nbsp;&#8599;</a></p></div>';
+    }
+}
+
 function activate_digital_render_admin() {
     $words = activate_digital_words();
     $console = activate_digital_console_host();
@@ -92,6 +105,7 @@ function activate_digital_render_admin() {
     echo '<div><h1 class="ad-strip__title">' . esc_html($words['platform.woocommerce.title']) . '</h1>';
     echo '<p class="ad-strip__line">' . esc_html($words['platform.woocommerce.tagline']) . '</p></div></header>';
     echo '<hr class="wp-header-end">';
+    activate_digital_review_ask($words);
     echo '<section class="ad-next"><p class="ad-eyebrow">' . esc_html($words['platform.woocommerce.next']) . '</p>';
     if ($connected) {
         echo '<h2>' . esc_html($words['platform.woocommerce.heading']) . '</h2>';

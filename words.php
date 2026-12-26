@@ -38,6 +38,8 @@ function activate_digital_words() {
         'platform.woocommerce.stay_heading' => __('If you disconnect, your passports stay live', 'activatedigital-digital-product-passports-for-woocommerce'),
         'platform.woocommerce.help' => __('Help', 'activatedigital-digital-product-passports-for-woocommerce'),
         'platform.woocommerce.badge' => __('Digital Product Passport', 'activatedigital-digital-product-passports-for-woocommerce'),
+        'platform.woocommerce.review_ask' => __('Your first passport is live. If ActivateDigital has saved you time, a short review helps other shops find it.', 'activatedigital-digital-product-passports-for-woocommerce'),
+        'platform.woocommerce.review_go' => __('Leave a review', 'activatedigital-digital-product-passports-for-woocommerce'),
         'steps.collect.storefront' => __('Storefront link', 'activatedigital-digital-product-passports-for-woocommerce'),
     );
 }

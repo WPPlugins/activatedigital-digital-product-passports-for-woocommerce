@@ -6,7 +6,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 11.2
-Stable tag: 0.4.3
+Stable tag: 0.4.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,18 +16,20 @@ Digital Product Passports (DPP) for WooCommerce: live QR/2D passport. 70%+ pre-s
 
 **Give every product in your shop its own EU Digital Product Passport.** ActivateDigital builds each one from the data your WooCommerce shop already holds, asks you only for what's missing and puts a passport badge on the product page.
 
-**Your first 5 passports are free.** Download the plugin, then press **Connect this shop**.
+**Your first 5 passports are free.** Install the plugin, press **Connect this shop** and start with 1 product. [See a live passport](https://dppcode.org/p/9506000134352?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing)
 
 = The numbers =
 
-* **70%+ resolved before your input.**
+* **70%+ solved before your input.**
 * **5 questions to solve a passport, not 22 fields to fill in.**
 * **3 steps from source data to live passport.**
 * **20+ ways to connect your data.** WooCommerce is one button.
-* **22 [EU ESPR requirements](https://activatedigital.ai/knowledge/category/textiles)** for textiles.
+* **22 [EU ESPR requirements](https://activatedigital.ai/knowledge/category/textiles?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing)** for textiles.
 * **1 product is enough to start.**
 
-*In current textile testing, richer existing product records reached about 71% of scoped decisions settled before the merchant answered anything. [See the data](https://activatedigital.ai/knowledge/guides/the-data-you-already-have).*
+*In current textile testing, richer existing product records reached about 71% of scoped decisions settled before the merchant answered anything, and the test flow averaged 5.1 initial product-specific confirmations per product. [See the data](https://activatedigital.ai/knowledge/guides/the-data-you-already-have?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing).*
+
+**Ready to try it?** [Create your free account](https://activatedigital.ai/workspace?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing&create=textiles) and publish your first passport today.
 
 = Why it works =
 
@@ -41,6 +43,8 @@ Digital Product Passports (DPP) for WooCommerce: live QR/2D passport. 70%+ pre-s
 2. **Build.** ActivateDigital works out every passport field it can, shows where each answer came from and asks only what it could not establish. Most questions are answered once for the whole shop.
 3. **{Activate}.** Approve and publish. The passport's address is written onto the product and onto each variation with its own barcode. The badge appears on the product page. Nobody pastes anything.
 
+Learn how a passport is built: [the data you already have](https://activatedigital.ai/knowledge/guides/the-data-you-already-have?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing) and [what a GS1 Digital Link is](https://activatedigital.ai/knowledge/fields/gs1-digital-link?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing).
+
 = What you get =
 
 * **A passport for each product** at its own permanent address on dppcode.org, with a GS1 Digital Link and a QR code.
@@ -50,9 +54,9 @@ Digital Product Passports (DPP) for WooCommerce: live QR/2D passport. 70%+ pre-s
 
 = Who it's for =
 
-Clothing and textile shops selling into the EU, where the Ecodesign for Sustainable Products Regulation (ESPR) brings Digital Product Passports in category by category. **Q4 2027 is the Commission's indicative timing for the textile act.** It's a planning date, not a compliance date. Shops that start now aren't starting from a blank page when the act lands.
+Clothing and textile shops selling into the EU, where the Ecodesign for Sustainable Products Regulation (ESPR) brings Digital Product Passports in category by category. **Q4 2027 is the Commission's indicative timing for the textile act.** It's a planning date, not a compliance date. Shops that start now aren't starting from a blank page when the act lands. Read the [ESPR timeline](https://activatedigital.ai/knowledge/digital-product-passport/timeline?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing) and the [textiles guide](https://activatedigital.ai/knowledge/category/textiles?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing).
 
-See how it works at [activatedigital.ai](https://activatedigital.ai/woocommerce-digital-product-passport).
+See how it works at [activatedigital.ai](https://activatedigital.ai/woocommerce-digital-product-passport?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing).
 
 = Pricing =
 
@@ -61,7 +65,19 @@ See how it works at [activatedigital.ai](https://activatedigital.ai/woocommerce-
 * Unlimited: 19.99 every 30 days for as many passports as you publish.
 * Prices are in US dollars or pounds sterling, at the same figures.
 
+Read how pricing works in [the cost guide](https://activatedigital.ai/knowledge/guides/cost?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing).
+
 The plugin is free, with nothing in it locked behind payment. ActivateDigital is a paid service, and nothing is charged until you choose a plan in the console. Payment is taken there, and the plugin never sees or stores payment details.
+
+= More from ActivateDigital =
+
+* [WooCommerce Digital Product Passport: how it works](https://activatedigital.ai/woocommerce-digital-product-passport?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing)
+* [Textile Digital Product Passport software](https://activatedigital.ai/textile-digital-product-passport-software?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing)
+* [The passport facts a WordPress shop has no governed home for](https://activatedigital.ai/knowledge/guides/what-does-not-map?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing)
+* [Partner Hub](https://activatedigital.ai/partners?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing), for agencies and partners who manage passports for several shops
+* Selling batteries? ActivateDigital also builds [Battery Passports](https://activatedigital.ai/battery-passport-software?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing) with the 32 (EU) 2023/1542 requirements.
+
+**Start today.** [Create your free account](https://activatedigital.ai/workspace?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing&create=textiles), connect your shop and publish your first passport. Your first 5 are free.
 
 = What the plugin does on your site =
 
@@ -139,9 +155,13 @@ Nothing new is read and nothing new is published, and every passport you already
 
 Yes. The plugin stores nothing on orders.
 
+= Can I see a real passport? =
+
+Yes. [Open a live passport](https://dppcode.org/p/9506000134352?utm_source=wordpress.org&utm_medium=listing&utm_campaign=woo_listing) and scan its QR code.
+
 = Where do I get help? =
 
-Email hello@signalanalytics.ai or visit https://activatedigital.ai/woocommerce-digital-product-passport.
+Email hi@activatedigital.ai or visit https://activatedigital.ai/woocommerce-digital-product-passport.
 
 == Screenshots ==
 
@@ -152,6 +172,11 @@ Email hello@signalanalytics.ai or visit https://activatedigital.ai/woocommerce-d
 5. 22 EU ESPR requirements for textiles, behind every passport at its own GS1 Digital Link address.
 
 == Changelog ==
+
+= 0.4.4 =
+* Once your first passport is live, the plugin page asks you once whether you would leave a review. Dismiss it or follow it and it does not come back.
+* Plainer wording in the plugin description.
+* The product page badge's small stylesheet is printed inside the page, so it no longer holds up the first paint.
 
 = 0.4.3 =
 * The plugin page is redesigned in ActivateDigital's look and says on every screen what to do next.

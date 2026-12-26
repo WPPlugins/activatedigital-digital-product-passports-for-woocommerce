@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: ActivateDigital: Digital Product Passports for WooCommerce
- * Description: Build Digital Product Passports from the product data your WooCommerce store already holds. ActivateDigital resolves what can be established and asks only for what genuinely remains.
- * Version: 0.4.3
+ * Description: Build Digital Product Passports from the product data your WooCommerce store already holds. ActivateDigital resolves what can be established and asks only for what remains.
+ * Version: 0.4.4
  * Author: ActivateDigital
  * License: GPL-2.0-or-later
  * Requires at least: 6.5
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('ACTIVATE_DIGITAL_VERSION', '0.4.3');
+define('ACTIVATE_DIGITAL_VERSION', '0.4.4');
 
 $activate_digital_config = __DIR__ . '/config.php';
 if (is_readable($activate_digital_config)) {

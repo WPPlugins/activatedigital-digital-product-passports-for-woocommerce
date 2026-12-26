@@ -9,11 +9,12 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-// Registered for every page, enqueued in the head of a product page, and named by the block,
-// so the badge never paints unstyled first.
+// Registered for every page, enqueued in the head of a product page and named by the block, so
+// the badge never paints unstyled. Its path lets WordPress print it inline: no blocking request.
 function activate_digital_badge_style() {
     wp_register_style('activate-digital-badge', plugins_url('assets/activatedigital-badge.css', __FILE__), array(),
         ACTIVATE_DIGITAL_VERSION);
+    wp_style_add_data('activate-digital-badge', 'path', __DIR__ . '/assets/activatedigital-badge.css');
     if (function_exists('is_product') && is_product()) {
         wp_enqueue_style('activate-digital-badge');
     }
@@ -31,6 +32,25 @@ function activate_digital_link_html($product_id) {
         . '<span>' . esc_html($words['platform.woocommerce.badge']) . '</span>'
         . '<span class="activate-digital-badge__go" aria-hidden="true">&#8599;</span></a></p>';
 }
+
+// Each size has its own finished address; Woo hands the page a size's data as it is chosen, so
+// the badge follows the choice. Nothing is composed here either.
+function activate_digital_variation_link($data, $product, $variation) {
+    $data['activate_digital_link'] = esc_url_raw((string) get_post_meta((int) $variation->get_id(), 'activate_digital_passport_link', true));
+    return $data;
+}
+add_filter('woocommerce_available_variation', 'activate_digital_variation_link', 10, 3);
+
+function activate_digital_badge_script() {
+    if (function_exists('is_product') && is_product()) {
+        wp_register_script('activate-digital-badge', '', array('jquery'), ACTIVATE_DIGITAL_VERSION, true);
+        wp_enqueue_script('activate-digital-badge');
+        wp_add_inline_script('activate-digital-badge', "jQuery(function($){var f=$('form.variations_form'),b=$('a.activate-digital-badge'),p=b.attr('href');"
+            . "f.on('found_variation',function(e,v){b.attr('href',v&&v.activate_digital_link?v.activate_digital_link:p);});"
+            . "f.on('reset_data',function(){b.attr('href',p);});});");
+    }
+}
+add_action('wp_enqueue_scripts', 'activate_digital_badge_script');
 
 function activate_digital_summary_link() {
     global $product;
